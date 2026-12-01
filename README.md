@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-11-30` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-01` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1,221 | 28,851 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +826 | 330,023 |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +622 | 68,325 |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +353 | 73,117 |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +175 | 20,426 |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1,590 | 30,942 |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +1,020 | 331,298 |
+| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +617 | 69,153 |
+| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +696 | 74,086 |
+| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +231 | 20,740 |
 
 ### Coverage gaps
 
@@ -174,9 +174,9 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 |---:|---|---:|---:|---|
 | 86.0 | `coding-agent` | 2 | — | `stitch-skills`, `app-store-compliance` |
 | 85.0 | `kimi` | 0 | — | `dsh-our-free-model`, `magpie` |
-| 84.3 | `machine-readable` | 0 | — | `ffmpeg-skill`, `security-audit-skill` |
-| 82.7 | `slop` | 0 | — | `diagram-design`, `impeccable` |
-| 81.1 | `https` | 0 | — | `CLI-Anything`, `DeepTutor` |
+| 84.1 | `machine-readable` | 0 | — | `ffmpeg-skill`, `security-audit-skill` |
+| 82.4 | `slop` | 0 | — | `diagram-design`, `impeccable` |
+| 80.4 | `https` | 0 | — | `CLI-Anything`, `DeepTutor` |
 
 <!-- TRENDING:END -->
 
