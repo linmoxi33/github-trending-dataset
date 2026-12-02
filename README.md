@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-01` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-02` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1,590 | 30,942 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +1,020 | 331,298 |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +617 | 69,153 |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +696 | 74,086 |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +231 | 20,740 |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1,593 | 32,874 |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +975 | 331,261 |
+| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +578 | 69,849 |
+| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +557 | 74,737 |
+| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +232 | 21,029 |
 
 ### Coverage gaps
 
@@ -175,8 +175,8 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 | 86.0 | `coding-agent` | 2 | — | `stitch-skills`, `app-store-compliance` |
 | 85.0 | `kimi` | 0 | — | `dsh-our-free-model`, `magpie` |
 | 84.1 | `machine-readable` | 0 | — | `ffmpeg-skill`, `security-audit-skill` |
-| 82.4 | `slop` | 0 | — | `diagram-design`, `impeccable` |
-| 80.4 | `https` | 0 | — | `CLI-Anything`, `DeepTutor` |
+| 82.3 | `slop` | 0 | — | `diagram-design`, `impeccable` |
+| 80.2 | `https` | 0 | — | `CLI-Anything`, `DeepTutor` |
 
 <!-- TRENDING:END -->
 
