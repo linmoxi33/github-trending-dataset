@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-02` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-03` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1,593 | 32,874 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +975 | 331,261 |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +578 | 69,849 |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +557 | 74,737 |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +232 | 21,029 |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1,418 | 34,365 |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +906 | 332,212 |
+| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +588 | 70,490 |
+| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +512 | 75,265 |
+| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +287 | 21,354 |
 
 ### Coverage gaps
 
@@ -174,9 +174,9 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 |---:|---|---:|---:|---|
 | 86.0 | `coding-agent` | 2 | — | `stitch-skills`, `app-store-compliance` |
 | 85.0 | `kimi` | 0 | — | `dsh-our-free-model`, `magpie` |
-| 84.1 | `machine-readable` | 0 | — | `ffmpeg-skill`, `security-audit-skill` |
-| 82.3 | `slop` | 0 | — | `diagram-design`, `impeccable` |
-| 80.2 | `https` | 0 | — | `CLI-Anything`, `DeepTutor` |
+| 84.0 | `machine-readable` | 0 | — | `ffmpeg-skill`, `security-audit-skill` |
+| 82.2 | `slop` | 0 | — | `diagram-design`, `impeccable` |
+| 80.0 | `https` | 0 | — | `CLI-Anything`, `DeepTutor` |
 
 <!-- TRENDING:END -->
 

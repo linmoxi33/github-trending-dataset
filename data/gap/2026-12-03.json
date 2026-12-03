@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T22:23:27+00:00",
+  "min_score": 45.0,
+  "candidates": [
+    {
+      "domain": "coding-agent",
+      "score": 86.0,
+      "breakdown": {
+        "crowding": 21.0,
+        "momentum": 40.0,
+        "spread": 25.0
+      },
+      "existing_lists": 2,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "google-labs-code/stitch-skills",
+        "mjmirza/app-store-compliance",
+        "GoogleChrome/modern-web-guidance-src"
+      ]
+    },
+    {
+      "domain": "kimi",
+      "score": 85.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Ebony-Vinyl/dsh-our-free-model",
+        "yetone/magpie"
+      ]
+    },
+    {
+      "domain": "machine-readable",
+      "score": 84.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.0,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "kajisho5/ffmpeg-skill",
+        "cloudflare/security-audit-skill"
+      ]
+    },
+    {
+      "domain": "slop",
+      "score": 82.2,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.2,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "cathrynlavery/diagram-design",
+        "pbakaus/impeccable"
+      ]
+    },
+    {
+      "domain": "https",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 35.0,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "HKUDS/CLI-Anything",
+        "HKUDS/DeepTutor"
+      ]
+    },
+    {
+      "domain": "tiktok",
+      "score": 79.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 34.5,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "mvanhorn/last30days-skill",
+        "zhouxiaoka/autoclip"
+      ]
+    },
+    {
+      "domain": "usage",
+      "score": 79.1,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.1,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Ebony-Vinyl/dsh-our-free-model"
+      ]
+    },
+    {
+      "domain": "sign-up",
+      "score": 79.1,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.1,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Ebony-Vinyl/dsh-our-free-model"
+      ]
+    },
+    {
+      "domain": "v4.1",
+      "score": 79.1,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.1,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Ebony-Vinyl/dsh-our-free-model"
+      ]
+    },
+    {
+      "domain": "frontier",
+      "score": 79.1,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.1,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Ebony-Vinyl/dsh-our-free-model"
+      ]
+    },
+    {
+      "domain": "among",
+      "score": 79.1,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.1,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Ebony-Vinyl/dsh-our-free-model"
+      ]
+    },
+    {
+      "domain": "reels",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 33.6,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "zhouxiaoka/autoclip",
+        "Jakeschincariol/instagram-agent-skill"
+      ]
+    },
+    {
+      "domain": "matrices",
+      "score": 78.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "disclosed-report",
+      "score": 78.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "slash",
+      "score": 78.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "external",
+      "score": 78.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "them",
+      "score": 78.0,
+      "breakdown": {
+        "crowding": 28.0,
+        "momentum": 40.0,
+        "spread": 10.0
+      },
+      "existing_lists": 1,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Ebony-Vinyl/dsh-our-free-model",
+        "yetone/magpie"
+      ]
+    },
+    {
+      "domain": "username",
+      "score": 77.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "sherlock-project/sherlock"
+      ]
+    },
+    {
+      "domain": "multi-phase",
+      "score": 77.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "cloudflare/security-audit-skill"
+      ]
+    },
+    {
+      "domain": "verified",
+      "score": 77.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "cloudflare/security-audit-skill"
+      ]
+    }
+  ],
+  "total_topics_seen": 359
+}
