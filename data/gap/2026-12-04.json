@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T11:44:01+00:00",
+  "min_score": 45.0,
+  "candidates": [
+    {
+      "domain": "tiktok",
+      "score": 82.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.9,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "zhouxiaoka/autoclip",
+        "mvanhorn/last30days-skill"
+      ]
+    },
+    {
+      "domain": "slop",
+      "score": 81.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.0,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "p-e-w/heretic",
+        "cathrynlavery/diagram-design"
+      ]
+    },
+    {
+      "domain": "slash",
+      "score": 79.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "disclosed-report",
+      "score": 79.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "matrices",
+      "score": 79.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "external",
+      "score": 79.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 39.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "methodology",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "obra/superpowers"
+      ]
+    },
+    {
+      "domain": "coding-agent",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 21.0,
+        "momentum": 37.6,
+        "spread": 20.0
+      },
+      "existing_lists": 2,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "ChromeDevTools/chrome-devtools-mcp",
+        "VoltAgent/awesome-design-md",
+        "google-labs-code/stitch-skills"
+      ]
+    },
+    {
+      "domain": "username",
+      "score": 77.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "sherlock-project/sherlock"
+      ]
+    },
+    {
+      "domain": "researches",
+      "score": 76.8,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.8,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "mvanhorn/last30days-skill"
+      ]
+    },
+    {
+      "domain": "subscription",
+      "score": 76.8,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.8,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "agy",
+      "score": 76.8,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.8,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "e.g",
+      "score": 76.8,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.8,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "available",
+      "score": 76.8,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.8,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "orca",
+      "score": 76.8,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.8,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "fleet",
+      "score": 76.8,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.8,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "cli-hub",
+      "score": 76.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "HKUDS/CLI-Anything"
+      ]
+    },
+    {
+      "domain": "cli-anything",
+      "score": 76.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "HKUDS/CLI-Anything"
+      ]
+    },
+    {
+      "domain": "clianything.cc",
+      "score": 76.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "HKUDS/CLI-Anything"
+      ]
+    },
+    {
+      "domain": "https",
+      "score": 76.5,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.5,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "HKUDS/CLI-Anything"
+      ]
+    }
+  ],
+  "total_topics_seen": 224
+}

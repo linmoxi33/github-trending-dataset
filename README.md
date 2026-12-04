@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-03` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-04` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | +1,418 | 34,365 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +906 | 332,212 |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | +588 | 70,490 |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | +512 | 75,265 |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +287 | 21,354 |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +743 | 338,922 |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +47 | 90,864 |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +222 | 16,703 |
+| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +291 | 20,176 |
+| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | — | +58 | 21,192 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 86.0 | `coding-agent` | 2 | — | `stitch-skills`, `app-store-compliance` |
-| 85.0 | `kimi` | 0 | — | `dsh-our-free-model`, `magpie` |
-| 84.0 | `machine-readable` | 0 | — | `ffmpeg-skill`, `security-audit-skill` |
-| 82.2 | `slop` | 0 | — | `diagram-design`, `impeccable` |
-| 80.0 | `https` | 0 | — | `CLI-Anything`, `DeepTutor` |
+| 82.9 | `tiktok` | 0 | — | `autoclip`, `last30days-skill` |
+| 81.0 | `slop` | 0 | — | `heretic`, `diagram-design` |
+| 79.5 | `slash` | 0 | — | `Claude-BugHunter` |
+| 79.5 | `disclosed-report` | 0 | — | `Claude-BugHunter` |
+| 79.5 | `matrices` | 0 | — | `Claude-BugHunter` |
 
 <!-- TRENDING:END -->
 
