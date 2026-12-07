@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-06` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-07` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +499 | 32,056 |
-| 2 | [jundot/omlx](https://github.com/jundot/omlx) | Python | +81 | 24,522 |
-| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +181 | 81,288 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,125 | 340,608 |
-| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +307 | 91,339 |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +1,170 | 54,460 |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +276 | 91,792 |
+| 3 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +427 | 21,523 |
+| 4 | [jundot/omlx](https://github.com/jundot/omlx) | Python | +306 | 24,814 |
+| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | +304 | 3,541 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 85.1 | `coding-agent` | 2 | — | `chrome-devtools-mcp`, `awesome-design-md` |
 | 82.8 | `tiktok` | 0 | — | `last30days-skill`, `autoclip` |
-| 81.0 | `slop` | 0 | — | `heretic`, `diagram-design` |
-| 79.8 | `brand` | 0 | — | `awesome-design-md`, `wacrm` |
-| 78.5 | `methodology` | 0 | — | `superpowers` |
+| 80.9 | `slop` | 0 | — | `heretic`, `diagram-design` |
+| 80.6 | `workspace` | 0 | — | `icm-architect`, `plannotator` |
+| 79.4 | `matrices` | 0 | — | `Claude-BugHunter` |
+| 79.4 | `external` | 0 | — | `Claude-BugHunter` |
 
 <!-- TRENDING:END -->
 
