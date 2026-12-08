@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-07` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-08` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +1,170 | 54,460 |
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +276 | 91,792 |
-| 3 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +427 | 21,523 |
-| 4 | [jundot/omlx](https://github.com/jundot/omlx) | Python | +306 | 24,814 |
-| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | +304 | 3,541 |
+| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +1,293 | 9,389 |
+| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +2,852 | 56,947 |
+| 3 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +573 | 92,155 |
+| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +1,306 | 21,026 |
+| 5 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +582 | 33,232 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 82.8 | `tiktok` | 0 | — | `last30days-skill`, `autoclip` |
+| 82.7 | `tiktok` | 0 | — | `autoclip`, `last30days-skill` |
+| 81.4 | `https` | 0 | — | `awesome-remote-job`, `CLI-Anything` |
 | 80.9 | `slop` | 0 | — | `heretic`, `diagram-design` |
-| 80.6 | `workspace` | 0 | — | `icm-architect`, `plannotator` |
-| 79.4 | `matrices` | 0 | — | `Claude-BugHunter` |
-| 79.4 | `external` | 0 | — | `Claude-BugHunter` |
+| 79.6 | `coding-agent` | 2 | — | `chrome-devtools-mcp`, `awesome-design-md` |
+| 79.6 | `amd` | 0 | — | `Strata`, `magnitude` |
 
 <!-- TRENDING:END -->
 
