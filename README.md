@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-09` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-10` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +398 | 62,446 |
-| 2 | [helm/helm](https://github.com/helm/helm) | Go | +23 | 30,794 |
-| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +1,709 | 10,264 |
-| 4 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | TypeScript | +129 | 83,548 |
-| 5 | [prettier/prettier](https://github.com/prettier/prettier) | JavaScript | +19 | 52,775 |
+| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +845 | 21,094 |
+| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | +1,750 | 15,686 |
+| 3 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +438 | 35,637 |
+| 4 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | +4 | 1,231 |
+| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +376 | 269,855 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 82.6 | `tiktok` | 0 | — | `last30days-skill`, `autoclip` |
-| 80.6 | `slop` | 0 | — | `heretic`, `diagram-design` |
-| 79.8 | `workspace` | 0 | — | `icm-architect`, `plannotator` |
-| 79.3 | `coding-agent` | 2 | — | `chrome-devtools-mcp`, `awesome-design-md` |
-| 79.2 | `silicon` | 0 | — | `magnitude`, `omlx` |
+| 84.7 | `coding-agent` | 2 | — | `context-mode`, `locally-uncensored` |
+| 83.3 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 82.4 | `amd` | 0 | — | `magnitude`, `Strata` |
+| 80.2 | `silicon` | 0 | — | `magnitude`, `omlx` |
+| 79.9 | `brand` | 0 | — | `awesome-design-md`, `wacrm` |
 
 <!-- TRENDING:END -->
 
