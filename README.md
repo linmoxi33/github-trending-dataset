@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-10` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-11` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +845 | 21,094 |
-| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | +1,750 | 15,686 |
-| 3 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +438 | 35,637 |
-| 4 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | +4 | 1,231 |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +376 | 269,855 |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +469 | 36,150 |
+| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +453 | 84,439 |
+| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +1,555 | 22,613 |
+| 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +673 | 92,642 |
+| 5 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | +175 | 23,331 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 84.7 | `coding-agent` | 2 | — | `context-mode`, `locally-uncensored` |
-| 83.3 | `e.g` | 0 | — | `LangBot`, `orca` |
-| 82.4 | `amd` | 0 | — | `magnitude`, `Strata` |
-| 80.2 | `silicon` | 0 | — | `magnitude`, `omlx` |
-| 79.9 | `brand` | 0 | — | `awesome-design-md`, `wacrm` |
+| 83.7 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 82.2 | `amd` | 0 | — | `magnitude`, `Strata` |
+| 79.8 | `machine-readable` | 0 | — | `security-audit-skill`, `ffmpeg-skill` |
+| 79.8 | `brand` | 0 | — | `awesome-design-md`, `wacrm` |
+| 79.5 | `silicon` | 0 | — | `magnitude`, `omlx` |
 
 <!-- TRENDING:END -->
 
