@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-11` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-12` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +469 | 36,150 |
-| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +453 | 84,439 |
-| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +1,555 | 22,613 |
-| 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +673 | 92,642 |
-| 5 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | +175 | 23,331 |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1,273 | 37,399 |
+| 2 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +648 | 5,694 |
+| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +926 | 23,527 |
+| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1,501 | 38,541 |
+| 5 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Lua | +108 | 2,141 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 83.7 | `e.g` | 0 | — | `LangBot`, `orca` |
-| 82.2 | `amd` | 0 | — | `magnitude`, `Strata` |
-| 79.8 | `machine-readable` | 0 | — | `security-audit-skill`, `ffmpeg-skill` |
-| 79.8 | `brand` | 0 | — | `awesome-design-md`, `wacrm` |
-| 79.5 | `silicon` | 0 | — | `magnitude`, `omlx` |
+| 85.3 | `coding-agent` | 2 | — | `context-mode`, `awesome-design-md` |
+| 83.9 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 82.6 | `amd` | 0 | — | `magnitude`, `Strata` |
+| 80.6 | `machine-readable` | 0 | — | `security-audit-skill`, `ffmpeg-skill` |
+| 80.1 | `silicon` | 0 | — | `magnitude`, `omlx` |
 
 <!-- TRENDING:END -->
 
