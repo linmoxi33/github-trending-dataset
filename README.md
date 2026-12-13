@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-12` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-13` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1,273 | 37,399 |
-| 2 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +648 | 5,694 |
-| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +926 | 23,527 |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1,501 | 38,541 |
-| 5 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Lua | +108 | 2,141 |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1,274 | 38,305 |
+| 2 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +649 | 6,225 |
+| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +927 | 24,240 |
+| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1,090 | 39,683 |
+| 5 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Lua | +108 | 2,239 |
 
 ### Coverage gaps
 
@@ -173,10 +173,10 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
 | 85.3 | `coding-agent` | 2 | — | `context-mode`, `awesome-design-md` |
-| 83.9 | `e.g` | 0 | — | `LangBot`, `orca` |
-| 82.6 | `amd` | 0 | — | `magnitude`, `Strata` |
+| 84.1 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 82.7 | `amd` | 0 | — | `magnitude`, `Strata` |
 | 80.6 | `machine-readable` | 0 | — | `security-audit-skill`, `ffmpeg-skill` |
-| 80.1 | `silicon` | 0 | — | `magnitude`, `omlx` |
+| 80.4 | `silicon` | 0 | — | `magnitude`, `omlx` |
 
 <!-- TRENDING:END -->
 
