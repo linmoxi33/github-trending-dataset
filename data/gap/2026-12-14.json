@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T11:06:09+00:00",
+  "min_score": 45.0,
+  "candidates": [
+    {
+      "domain": "e.g",
+      "score": 85.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "langbot-app/LangBot",
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "amd",
+      "score": 82.8,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.8,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "magnitudedev/magnitude",
+        "Niko1221/Strata"
+      ]
+    },
+    {
+      "domain": "they",
+      "score": 80.1,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 35.1,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "KeygraphHQ/shannon",
+        "magnitudedev/magnitude"
+      ]
+    },
+    {
+      "domain": "agy",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "subscription",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "available",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "orca",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "fleet",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "coding-agent",
+      "score": 79.6,
+      "breakdown": {
+        "crowding": 21.0,
+        "momentum": 38.6,
+        "spread": 20.0
+      },
+      "existing_lists": 2,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "mksglu/context-mode",
+        "PurpleDoubleD/locally-uncensored",
+        "google-labs-code/stitch-skills"
+      ]
+    },
+    {
+      "domain": "artex",
+      "score": 78.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.9,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "agpl-3.0",
+      "score": 78.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.9,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "model-agnostic",
+      "score": 78.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.9,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "evidence-backed",
+      "score": 78.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.9,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "autumn-27",
+      "score": 78.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.9,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "continuation",
+      "score": 78.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.9,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "external",
+      "score": 78.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "matrices",
+      "score": 78.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "disclosed-report",
+      "score": 78.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "slash",
+      "score": 78.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    },
+    {
+      "domain": "methodology",
+      "score": 77.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "obra/superpowers"
+      ]
+    }
+  ],
+  "total_topics_seen": 319
+}
