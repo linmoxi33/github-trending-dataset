@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-14` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-15` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2,731 | 102,507 |
-| 2 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1,059 | 39,834 |
-| 3 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Go | +134 | 4,560 |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +87 | 12,228 |
-| 5 | [openai/skills](https://github.com/openai/skills) | Python | +99 | 29,623 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,689 | 15,340 |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +3,188 | 106,241 |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +671 | 272,805 |
+| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1,215 | 13,710 |
+| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +2,655 | 17,138 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
+| 86.0 | `coding-agent` | 2 | — | `context-mode`, `locally-uncensored` |
 | 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
-| 82.8 | `amd` | 0 | — | `magnitude`, `Strata` |
-| 80.1 | `they` | 0 | — | `shannon`, `magnitude` |
-| 80.0 | `agy` | 0 | — | `orca` |
+| 82.4 | `amd` | 0 | — | `magnitude`, `Strata` |
 | 80.0 | `subscription` | 0 | — | `orca` |
+| 80.0 | `orca` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
 
