@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-15` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-16` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,689 | 15,340 |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +3,188 | 106,241 |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +671 | 272,805 |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1,215 | 13,710 |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +2,655 | 17,138 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,685 | 17,049 |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +3,193 | 107,685 |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +672 | 273,325 |
+| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1,216 | 14,406 |
+| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +2,654 | 18,168 |
 
 ### Coverage gaps
 
@@ -174,8 +174,8 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 |---:|---|---:|---:|---|
 | 86.0 | `coding-agent` | 2 | — | `context-mode`, `locally-uncensored` |
 | 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
-| 82.4 | `amd` | 0 | — | `magnitude`, `Strata` |
-| 80.0 | `subscription` | 0 | — | `orca` |
+| 82.0 | `amd` | 0 | — | `magnitude`, `Strata` |
+| 80.0 | `available` | 0 | — | `orca` |
 | 80.0 | `orca` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
