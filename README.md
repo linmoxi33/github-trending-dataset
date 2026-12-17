@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-16` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-17` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,685 | 17,049 |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +3,193 | 107,685 |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +672 | 273,325 |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1,216 | 14,406 |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +2,654 | 18,168 |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +620 | 10,266 |
+| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +825 | 2,673 |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2,118 | 108,792 |
+| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +753 | 71,488 |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,313 | 349,791 |
 
 ### Coverage gaps
 
@@ -172,9 +172,9 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 86.0 | `coding-agent` | 2 | — | `context-mode`, `locally-uncensored` |
+| 86.0 | `coding-agent` | 2 | — | `passenger`, `context-mode` |
 | 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
-| 82.0 | `amd` | 0 | — | `magnitude`, `Strata` |
+| 80.7 | `brand` | 0 | — | `wacrm`, `awesome-design-md` |
 | 80.0 | `available` | 0 | — | `orca` |
 | 80.0 | `orca` | 0 | — | `orca` |
 
