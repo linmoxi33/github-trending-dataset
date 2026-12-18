@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-17` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-18` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +620 | 10,266 |
-| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +825 | 2,673 |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2,118 | 108,792 |
-| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +753 | 71,488 |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,313 | 349,791 |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,248 | 11,341 |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,347 | 350,968 |
+| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1,265 | 72,614 |
+| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +265 | 6,037 |
+| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +670 | 3,084 |
 
 ### Coverage gaps
 
@@ -174,9 +174,9 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 |---:|---|---:|---:|---|
 | 86.0 | `coding-agent` | 2 | — | `passenger`, `context-mode` |
 | 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
-| 80.7 | `brand` | 0 | — | `wacrm`, `awesome-design-md` |
-| 80.0 | `available` | 0 | — | `orca` |
-| 80.0 | `orca` | 0 | — | `orca` |
+| 80.0 | `fleet` | 0 | — | `orca` |
+| 80.0 | `subscription` | 0 | — | `orca` |
+| 80.0 | `agy` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
 
