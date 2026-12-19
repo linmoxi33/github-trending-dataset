@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-18` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-19` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,248 | 11,341 |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,347 | 350,968 |
-| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1,265 | 72,614 |
-| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +265 | 6,037 |
-| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +670 | 3,084 |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,243 | 352,114 |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +677 | 4,120 |
+| 3 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,136 | 12,029 |
+| 4 | [php/php-src](https://github.com/php/php-src) | C | +24 | 41,994 |
+| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +718 | 6,610 |
 
 ### Coverage gaps
 
@@ -172,10 +172,10 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 86.0 | `coding-agent` | 2 | — | `passenger`, `context-mode` |
+| 86.0 | `coding-agent` | 2 | — | `cinetic`, `context-mode` |
 | 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 80.0 | `orca` | 0 | — | `orca` |
 | 80.0 | `fleet` | 0 | — | `orca` |
-| 80.0 | `subscription` | 0 | — | `orca` |
 | 80.0 | `agy` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
