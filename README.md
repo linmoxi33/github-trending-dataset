@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-19` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-20` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,243 | 352,114 |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +677 | 4,120 |
-| 3 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,136 | 12,029 |
-| 4 | [php/php-src](https://github.com/php/php-src) | C | +24 | 41,994 |
-| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +718 | 6,610 |
+| 1 | [google/GNM](https://github.com/google/GNM) | Python | +351 | 3,019 |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,319 | 5,391 |
+| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +91 | 52,196 |
+| 4 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +21 | 481 |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,170 | 353,111 |
 
 ### Coverage gaps
 
@@ -174,8 +174,8 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 |---:|---|---:|---:|---|
 | 86.0 | `coding-agent` | 2 | — | `cinetic`, `context-mode` |
 | 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 80.0 | `subscription` | 0 | — | `orca` |
 | 80.0 | `orca` | 0 | — | `orca` |
-| 80.0 | `fleet` | 0 | — | `orca` |
 | 80.0 | `agy` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
