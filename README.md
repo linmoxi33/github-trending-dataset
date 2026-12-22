@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-21` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-22` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [google/GNM](https://github.com/google/GNM) | Python | +1,240 | 4,437 |
-| 2 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +327 | 878 |
-| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,369 | 7,077 |
-| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | TypeScript | +57 | 23,409 |
-| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +180 | 23,114 |
+| 1 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +753 | 53,592 |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,926 | 9,211 |
+| 3 | [google/GNM](https://github.com/google/GNM) | Python | +1,839 | 7,018 |
+| 4 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,134 | 4,250 |
+| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | +1,640 | 133,409 |
 
 ### Coverage gaps
 
@@ -173,9 +173,9 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
 | 86.0 | `coding-agent` | 2 | — | `cinetic`, `jcode` |
-| 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
-| 82.1 | `self-hosted` | 1 | juandecarrion/awesome-self-hosted (162) | `immich`, `libredesk` |
-| 82.0 | `methodology` | 0 | — | `Claude-Red`, `superpowers` |
+| 80.0 | `orca` | 0 | — | `orca` |
+| 80.0 | `subscription` | 0 | — | `orca` |
+| 80.0 | `fleet` | 0 | — | `orca` |
 | 80.0 | `agy` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
