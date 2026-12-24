@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-23` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-24` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,518 | 9,138 |
-| 2 | [google/GNM](https://github.com/google/GNM) | Python | +2,312 | 8,349 |
-| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +568 | 12,214 |
-| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +324 | 8,078 |
-| 5 | [google/skills](https://github.com/google/skills) | Python | +117 | 26,785 |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +14 | 29,607 |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | +34 | 30,224 |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Java | +17 | 34,470 |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | TypeScript | +1 | 37,216 |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | JavaScript | +24 | 90,252 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 86.0 | `coding-agent` | 2 | — | `Skills`, `jcode` |
-| 80.8 | `popular` | 0 | — | `bootstrap`, `awesome-design-md` |
-| 80.0 | `e.g` | 0 | — | `orca` |
+| 86.0 | `coding-agent` | 2 | — | `pi`, `cinetic` |
+| 80.0 | `available` | 0 | — | `orca` |
+| 80.0 | `subscription` | 0 | — | `orca` |
 | 80.0 | `orca` | 0 | — | `orca` |
-| 80.0 | `fleet` | 0 | — | `orca` |
+| 80.0 | `e.g` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
 

@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T03:46:41+00:00",
+  "min_score": 45.0,
+  "candidates": [
+    {
+      "domain": "coding-agent",
+      "score": 86.0,
+      "breakdown": {
+        "crowding": 21.0,
+        "momentum": 40.0,
+        "spread": 25.0
+      },
+      "existing_lists": 2,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "earendil-works/pi",
+        "Leonxlnx/cinetic",
+        "VoltAgent/awesome-design-md"
+      ]
+    },
+    {
+      "domain": "available",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "subscription",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "orca",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "e.g",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "agy",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "fleet",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "designed",
+      "score": 78.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 33.9,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "deepseek-ai/3FS",
+        "google-labs-code/stitch-skills"
+      ]
+    },
+    {
+      "domain": "continuation",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "autumn-27",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "artex",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "evidence-backed",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "model-agnostic",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "agpl-3.0",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "heygen",
+      "score": 77.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "heygen-com/hyperframes"
+      ]
+    },
+    {
+      "domain": "hyperframes",
+      "score": 77.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "heygen-com/hyperframes"
+      ]
+    },
+    {
+      "domain": "remake",
+      "score": 77.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "heygen-com/hyperframes"
+      ]
+    },
+    {
+      "domain": "footage",
+      "score": 77.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "heygen-com/hyperframes"
+      ]
+    },
+    {
+      "domain": "mp4",
+      "score": 77.4,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.4,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "heygen-com/hyperframes"
+      ]
+    },
+    {
+      "domain": "slash",
+      "score": 77.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "elementalsouls/Claude-BugHunter"
+      ]
+    }
+  ],
+  "total_topics_seen": 315
+}
