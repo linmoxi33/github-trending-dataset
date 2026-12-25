@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-24` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-25` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +14 | 29,607 |
-| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | +34 | 30,224 |
-| 3 | [apache/kafka](https://github.com/apache/kafka) | Java | +17 | 34,470 |
-| 4 | [solidjs/solid](https://github.com/solidjs/solid) | TypeScript | +1 | 37,216 |
-| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | JavaScript | +24 | 90,252 |
+| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,251 | 170,295 |
+| 2 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +560 | 9,512 |
+| 3 | [google/skills](https://github.com/google/skills) | Python | +267 | 27,499 |
+| 4 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +1,669 | 12,413 |
+| 5 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +422 | 129,462 |
 
 ### Coverage gaps
 
@@ -173,10 +173,10 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
 | 86.0 | `coding-agent` | 2 | — | `pi`, `cinetic` |
-| 80.0 | `available` | 0 | — | `orca` |
+| 85.0 | `e.g` | 0 | — | `orca`, `LangBot` |
 | 80.0 | `subscription` | 0 | — | `orca` |
-| 80.0 | `orca` | 0 | — | `orca` |
-| 80.0 | `e.g` | 0 | — | `orca` |
+| 80.0 | `agy` | 0 | — | `orca` |
+| 80.0 | `fleet` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
 
