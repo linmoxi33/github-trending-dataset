@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-25` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-26` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,251 | 170,295 |
-| 2 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +560 | 9,512 |
-| 3 | [google/skills](https://github.com/google/skills) | Python | +267 | 27,499 |
-| 4 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +1,669 | 12,413 |
-| 5 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +422 | 129,462 |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +950 | 18,273 |
+| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | Dart | +2,375 | 77,934 |
+| 3 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +870 | 10,256 |
+| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +469 | 61,311 |
+| 5 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +69 | 30,344 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 86.0 | `coding-agent` | 2 | — | `pi`, `cinetic` |
+| 86.0 | `coding-agent` | 2 | — | `cinetic`, `jcode` |
 | 85.0 | `e.g` | 0 | — | `orca`, `LangBot` |
-| 80.0 | `subscription` | 0 | — | `orca` |
+| 80.0 | `dsh-go` | 0 | — | `dsh-Go` |
 | 80.0 | `agy` | 0 | — | `orca` |
-| 80.0 | `fleet` | 0 | — | `orca` |
+| 80.0 | `subscription` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
 
