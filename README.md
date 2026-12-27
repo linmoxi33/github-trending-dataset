@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-26` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-27` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +950 | 18,273 |
-| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | Dart | +2,375 | 77,934 |
-| 3 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +870 | 10,256 |
-| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +469 | 61,311 |
-| 5 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +69 | 30,344 |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,276 | 19,730 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +512 | 8,111 |
+| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,299 | 173,089 |
+| 4 | [google/or-tools](https://github.com/google/or-tools) | C++ | +207 | 15,379 |
+| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +1,380 | 13,025 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 86.0 | `coding-agent` | 2 | — | `cinetic`, `jcode` |
-| 85.0 | `e.g` | 0 | — | `orca`, `LangBot` |
-| 80.0 | `dsh-go` | 0 | — | `dsh-Go` |
-| 80.0 | `agy` | 0 | — | `orca` |
+| 85.8 | `coding-agent` | 2 | — | `pi-web`, `cinetic` |
+| 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 81.9 | `tiktok` | 0 | — | `last30days-skill`, `autoclip` |
 | 80.0 | `subscription` | 0 | — | `orca` |
+| 80.0 | `orca` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
 
