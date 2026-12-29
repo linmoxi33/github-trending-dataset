@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-28` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-29` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,579 | 21,357 |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +770 | 9,291 |
-| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +1,913 | 127,064 |
-| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | +675 | 8,176 |
-| 5 | [google/or-tools](https://github.com/google/or-tools) | C++ | +649 | 16,056 |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,492 | 11,273 |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,853 | 22,899 |
+| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +841 | 4,054 |
+| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,546 | 28,623 |
+| 5 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | +680 | 8,794 |
 
 ### Coverage gaps
 
@@ -172,10 +172,10 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 85.8 | `coding-agent` | 2 | — | `pi-web`, `cinetic` |
 | 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 80.7 | `coding-agent` | 2 | — | `cinetic`, `awesome-design-md` |
 | 80.0 | `subscription` | 0 | — | `orca` |
-| 80.0 | `available` | 0 | — | `orca` |
+| 80.0 | `fleet` | 0 | — | `orca` |
 | 80.0 | `agy` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
