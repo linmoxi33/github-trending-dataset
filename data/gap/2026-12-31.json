@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T03:57:35+00:00",
+  "min_score": 45.0,
+  "candidates": [
+    {
+      "domain": "coding-agent",
+      "score": 86.0,
+      "breakdown": {
+        "crowding": 21.0,
+        "momentum": 40.0,
+        "spread": 25.0
+      },
+      "existing_lists": 2,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "pbakaus/impeccable",
+        "Leonxlnx/cinetic",
+        "VoltAgent/awesome-design-md"
+      ]
+    },
+    {
+      "domain": "e.g",
+      "score": 85.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "langbot-app/LangBot",
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "orca",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "fleet",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "subscription",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "available",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "agy",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "dsh-go",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "ccch1mneyyy/dsh-Go"
+      ]
+    },
+    {
+      "domain": "autumn-27",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "agpl-3.0",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "artex",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "continuation",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "model-agnostic",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "evidence-backed",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "isolated",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 33.6,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "yushui2022/Moltskin-Browser",
+        "NVIDIA/NOCA"
+      ]
+    },
+    {
+      "domain": "request",
+      "score": 77.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "domain": "moves",
+      "score": 77.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "domain": "typed",
+      "score": 77.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "kalil0321/reverse-api-engineer"
+      ]
+    },
+    {
+      "domain": "cinematic",
+      "score": 77.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Leonxlnx/cinetic"
+      ]
+    },
+    {
+      "domain": "signal",
+      "score": 76.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 36.9,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Thysrael/Horizon"
+      ]
+    }
+  ],
+  "total_topics_seen": 304
+}

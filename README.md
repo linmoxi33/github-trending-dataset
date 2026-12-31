@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-30` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2026-12-31` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +2,086 | 13,400 |
-| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,508 | 30,639 |
-| 3 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,197 | 23,974 |
-| 4 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +1,877 | 5,326 |
-| 5 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | +295 | 8,045 |
+| 1 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +2,574 | 33,013 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +2,326 | 14,992 |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,689 | 362,594 |
+| 4 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Python | +495 | 46,847 |
+| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | +1,065 | 134,154 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 85.7 | `coding-agent` | 2 | — | `impeccable`, `cinetic` |
-| 85.0 | `e.g` | 0 | — | `orca`, `LangBot` |
-| 81.3 | `professional` | 0 | — | `ui-ux-pro-max-skill`, `blender-skills` |
-| 80.0 | `fleet` | 0 | — | `orca` |
+| 86.0 | `coding-agent` | 2 | — | `impeccable`, `cinetic` |
+| 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
 | 80.0 | `orca` | 0 | — | `orca` |
+| 80.0 | `fleet` | 0 | — | `orca` |
+| 80.0 | `subscription` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
 
