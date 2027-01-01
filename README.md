@@ -154,17 +154,17 @@ A high score means several projects are pulling attention to a domain that nobod
 
 <!-- TRENDING:START -->
 
-**Last snapshot:** `2026-12-31` · source: [github.com/trending](https://github.com/trending)
+**Last snapshot:** `2027-01-01` · source: [github.com/trending](https://github.com/trending)
 
 ### Top 5 · today
 
 | # | Repository | Language | Stars today | Total |
 |---:|---|---|---:|---:|
-| 1 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +2,574 | 33,013 |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +2,326 | 14,992 |
-| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,689 | 362,594 |
-| 4 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Python | +495 | 46,847 |
-| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | +1,065 | 134,154 |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,260 | 16,065 |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,489 | 363,713 |
+| 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +207 | 56,060 |
+| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +968 | 90,675 |
+| 5 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | +152 | 43,034 |
 
 ### Coverage gaps
 
@@ -172,11 +172,11 @@ Domains trending right now that have **no dedicated awesome-list** in the index.
 
 | Score | Domain | Existing lists | Best existing | Witnesses |
 |---:|---|---:|---:|---|
-| 86.0 | `coding-agent` | 2 | — | `impeccable`, `cinetic` |
 | 85.0 | `e.g` | 0 | — | `LangBot`, `orca` |
+| 81.0 | `coding-agent` | 2 | — | `cinetic`, `awesome-design-md` |
+| 80.0 | `dsh-go` | 0 | — | `dsh-Go` |
+| 80.0 | `available` | 0 | — | `orca` |
 | 80.0 | `orca` | 0 | — | `orca` |
-| 80.0 | `fleet` | 0 | — | `orca` |
-| 80.0 | `subscription` | 0 | — | `orca` |
 
 <!-- TRENDING:END -->
 
