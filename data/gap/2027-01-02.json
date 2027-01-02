@@ -1,0 +1,313 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:46:56+00:00",
+  "min_score": 45.0,
+  "candidates": [
+    {
+      "domain": "e.g",
+      "score": 85.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "langbot-app/LangBot",
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "sandboxes",
+      "score": 83.9,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.9,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "bytedance/deer-flow",
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "coding-agent",
+      "score": 81.0,
+      "breakdown": {
+        "crowding": 21.0,
+        "momentum": 40.0,
+        "spread": 20.0
+      },
+      "existing_lists": 2,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "Leonxlnx/cinetic",
+        "VoltAgent/awesome-design-md",
+        "mksglu/context-mode"
+      ]
+    },
+    {
+      "domain": "fleet",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "orca",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "available",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "subscription",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "agy",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "stablyai/orca"
+      ]
+    },
+    {
+      "domain": "dsh-go",
+      "score": 80.0,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 40.0,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "ccch1mneyyy/dsh-Go"
+      ]
+    },
+    {
+      "domain": "bundles",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "replayable",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "verifiers",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "isolated",
+      "score": 78.6,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 38.6,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "BaaRai/ARTEX"
+      ]
+    },
+    {
+      "domain": "tilemaps",
+      "score": 77.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "domain": "export",
+      "score": 77.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "domain": "tiled",
+      "score": 77.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "domain": "effects",
+      "score": 77.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "domain": "spritesheets",
+      "score": 77.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "domain": "sprite",
+      "score": 77.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 37.3,
+        "spread": 5.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "0x0funky/agent-sprite-forge"
+      ]
+    },
+    {
+      "domain": "reusable",
+      "score": 77.3,
+      "breakdown": {
+        "crowding": 35.0,
+        "momentum": 32.3,
+        "spread": 10.0
+      },
+      "existing_lists": 0,
+      "existing_top_stars": 0,
+      "existing_top_repo": null,
+      "witnesses": [
+        "NVIDIA/SkillEvaluator",
+        "sickn33/agentic-awesome-skills"
+      ]
+    }
+  ],
+  "total_topics_seen": 394
+}
